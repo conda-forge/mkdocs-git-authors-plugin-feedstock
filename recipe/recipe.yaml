@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mkdocs-git-authors-plugin
-  version: 0.9.6
+  version: "1.1.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 180cc80ef78d553676b850fb783e13506d7eadd30b13a070aa085b2d9ad0607d
+  sha256: c2983e1f2dae86c7f6f497d932d212d8c348f0436e477c1d9e2263e1a9d17f32
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv
 
